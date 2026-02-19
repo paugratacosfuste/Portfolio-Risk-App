@@ -1,0 +1,9 @@
+skills/
+*.pdf
+2026-02-18-portfoliorisk-lab-design.md
+2026-02-18-portfoliorisk-lab-implementation.md
+__pycache__/
+*.pyc
+.DS_Store
+portfolio-risk-app-env/
+.env
